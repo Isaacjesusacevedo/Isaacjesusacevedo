@@ -60,7 +60,7 @@ Metodologías
         <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square" />
         <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square" />
       </p>
-      <a href="https://isaacjesusacevedo.github.io/portfolio">
+      <a href="https://isaacjesusacevedo.github.io/Portfolio/">
         <img src="https://img.shields.io/badge/🔗%20Ver%20Demo-4285F4?style=for-the-badge" />
       </a>
     </td>
@@ -105,7 +105,7 @@ Inglés: Intermedio-alto (B2) — Comunicación escrita y verbal, lectura de doc
     <img src="https://img.shields.io/badge/📧%20Email-isaac.acevedor1610@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <br><br>
-  <a href="https://isaacjesusacevedo.github.io/portfolio">
+  <a href="https://isaacjesusacevedo.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/🌐%20Portfolio-isaacjesusacevedo.github.io/portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <br><br>
