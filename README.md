@@ -6,7 +6,7 @@
   <a href="mailto:isaac.acevedor1610@gmail.com">
     <img src="https://img.shields.io/badge/Email-isaac.acevedor1610@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://isaacjesusacevedo.github.io/portfolio">
+  <a href="https://isaacjesusacevedo.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Visitar%20Sitio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/isaac-acevedo-9a41a4282/">
