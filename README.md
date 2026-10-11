@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Isaac%20Jes%C3%BAs%20Acevedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollador%20Web%20%7C%20JavaScript%20%C2%B7%20Node.js%20%C2%B7%20Vue.js%20%C2%B7%20SQL%20Server&descAlignY=55&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Isaac%20Jes%C3%BAs%20Acevedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollador%20Web%20%7C%20Vue.js%20%C2%B7%20TypeScript%20%C2%B7%20ASP.NET%20Core%20%C2%B7%20SQL%20Server&descAlignY=55&descSize=18" />
   <h3>👨‍💻 Desarrollador Web</h3>
-  <p><strong>JavaScript · Node.js · React · Vue.js · SQL Server · Git · APIs REST</strong></p>
+  <p><strong>Vue.js · TypeScript · ASP.NET Core · SQL Server · PostgreSQL · APIs REST · Git</strong></p>
   <a href="mailto:isaac.acevedor1610@gmail.com">
     <img src="https://img.shields.io/badge/Email-isaac.acevedor1610@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -15,26 +15,100 @@
 
 ## 🚀 Sobre mí
 
-Soy Desarrollador Web con experiencia práctica en desarrollo full-stack, construyendo aplicaciones web modernas con JavaScript, Node.js, React y Vue.js. Trabajo con bases de datos relacionales (SQL Server), diseño y consumo APIs REST, y uso Git para el control de versiones.
+Soy Desarrollador Web y construyo aplicaciones full-stack con **Vue 3 + TypeScript** en el frontend y **ASP.NET Core + SQL Server / PostgreSQL** en el backend: APIs REST con autenticación JWT, arquitectura en capas, tests automatizados y despliegue en la nube.
 
-Estudio Analista en Sistemas (3er año) en el ISFD y T N°114 — Instituto Tupac Amaru. Entre febrero 2023 y noviembre 2024 me desempeñé además como Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web.
+Estudio Analista en Sistemas (3er año) en el ISFD y T N°114 — Instituto Tupac Amaru. Entre febrero 2023 y noviembre 2024 fui además Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web. Sigo ampliando mi stack con Node.js y React.
 
-Complemento mi perfil técnico con 5 años de experiencia en control de operaciones y gestión de datos, lo que me aporta capacidad analítica, organización, proactividad y orientación a resultados en cualquier equipo de desarrollo.
+Sumo 5 años de experiencia en control de operaciones y gestión de datos, lo que me aporta capacidad analítica, organización y orientación a resultados en cualquier equipo de desarrollo.
 
 💡 *"Construyo código limpio, bien documentado y orientado a la calidad, aplicando metodologías ágiles (Scrum/Kanban) en cada proyecto."*
+
+## 📂 Proyectos Destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ Sistema de Gestión Institucional</h3>
+      <p>Plataforma de gestión académica del Instituto Tupac Amaru: carreras, alumnos, profesores, formularios e inscripciones. Backend en <strong>ASP.NET Core 9</strong> con arquitectura N-Tier (AD → BR → API), autenticación <strong>JWT</strong> y hash con BCrypt, más 44 tests (MSTest + Moq). Frontend en <strong>Vue 3 + TypeScript</strong>. <em>Proyecto en equipo.</em></p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white&style=flat-square" />
+      </p>
+      <a href="https://github.com/Isaacjesusacevedo/PaginaWebTupacAmaru">
+        <img src="https://img.shields.io/badge/📁%20Ver%20Repositorio-181717?style=for-the-badge&logo=github" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔮 Brana — Esoteric Store</h3>
+      <p>E-commerce de moda esotérica: catálogo con filtros y paginación, carrito, checkout de invitado y panel de administración con login JWT y carga de imágenes a <strong>Cloudinary</strong>. Backend <strong>ASP.NET Core 9 + EF Core</strong> sobre <strong>PostgreSQL (Supabase)</strong>, en Docker.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" />
+      </p>
+      <a href="https://transcendent-torrone-b7c5f8.netlify.app">
+        <img src="https://img.shields.io/badge/🔗%20Ver%20Demo-4285F4?style=for-the-badge" />
+      </a>
+      <a href="https://github.com/Isaacjesusacevedo/Brana">
+        <img src="https://img.shields.io/badge/📁%20Repositorio-181717?style=for-the-badge&logo=github" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💇‍♀️ MyMQueens</h3>
+      <p>Aplicación web para reservar turnos en peluquería y nail art: catálogo de servicios, combos con descuento y selección múltiple de servicios por reserva. Interfaz responsive construida con <strong>Vue 3 + Vite + TypeScript</strong> y publicada en GitHub Pages.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" />
+      </p>
+      <a href="https://isaacjesusacevedo.github.io/MyMQueens/">
+        <img src="https://img.shields.io/badge/🔗%20Ver%20Demo-4285F4?style=for-the-badge" />
+      </a>
+      <a href="https://github.com/Isaacjesusacevedo/MyMQueens">
+        <img src="https://img.shields.io/badge/📁%20Repositorio-181717?style=for-the-badge&logo=github" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Portfolio Personal</h3>
+      <p>Mi sitio personal, hecho desde cero con <strong>HTML5 semántico, CSS3 y Bootstrap 5.3</strong>. Incluye tema claro/oscuro, formulario de contacto con validación y envío real de emails (EmailJS), SEO con Open Graph y Schema.org, y buenas prácticas de accesibilidad.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=flat-square" />
+      </p>
+      <a href="https://isaacjesusacevedo.github.io/Portfolio/">
+        <img src="https://img.shields.io/badge/🔗%20Ver%20Demo-4285F4?style=for-the-badge" />
+      </a>
+      <a href="https://github.com/Isaacjesusacevedo/Portfolio">
+        <img src="https://img.shields.io/badge/📁%20Repositorio-181717?style=for-the-badge&logo=github" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+🚧 **En desarrollo:** API REST con Node.js + Express + SQL Server y frontend en React.
 
 ## 🛠️ Stack Tecnológico
 
 **Lenguajes y Frameworks**
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 </p>
 
 **Bases de Datos**
@@ -48,6 +122,7 @@ Complemento mi perfil técnico con 5 años de experiencia en control de operacio
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
@@ -58,53 +133,6 @@ Complemento mi perfil técnico con 5 años de experiencia en control de operacio
   <img src="https://img.shields.io/badge/Kanban-FF9900?style=for-the-badge&logo=trello&logoColor=white" />
   <img src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 </p>
-
-## 📂 Proyectos Destacados
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Portfolio Personal</h3>
-      <p>Sitio web personal desarrollado con <strong>Vue.js</strong>, mostrando proyectos, habilidades y experiencia.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square" />
-      </p>
-      <a href="https://isaacjesusacevedo.github.io/Portfolio/">
-        <img src="https://img.shields.io/badge/🔗%20Ver%20Demo-4285F4?style=for-the-badge" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Sistema de Control de Gestión</h3>
-      <p>Sistema implementado en <strong>Excel avanzado</strong> con macros y fórmulas complejas para reemplazar procesos manuales en Toxic Shine. Hoy en uso activo.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Excel-217346?logo=microsoft-excel&logoColor=white&style=flat-square" />
-        <img src="https://img.shields.io/badge/VBA-217346?logo=microsoft&logoColor=white&style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔀 Orange-Blue</h3>
-      <p>Aplicación web interactiva con <strong>Vue.js y TypeScript</strong>: manejo de visibilidades dinámicas y componentes reutilizables.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗄️ Base de Datos de Inscripción Académica</h3>
-      <p>Rediseño de una base de datos multi-tabla en <strong>SQL Server</strong>: stored procedures, validaciones de duplicados y corrección de tipos de datos.</p>
-      <p>
-        <img src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white&style=flat-square" />
-        <img src="https://img.shields.io/badge/SSMS-CC2927?logo=microsoft-sql-server&logoColor=white&style=flat-square" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-🚧 **En desarrollo:** API REST con Node.js + Express + SQL Server, frontend en React.
 
 ## 💼 Experiencia
 
@@ -118,7 +146,7 @@ Instituto Tupac Amaru | Febrero 2023 – Noviembre 2024
 ### 📋 Operario
 Toxic Shine | Junio 2021 – Actualidad
 
-- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel que reemplazó procesos manuales y hoy está en uso activo.
+- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel (macros y fórmulas avanzadas) que reemplazó procesos manuales y hoy está en uso activo.
 - Analicé y validé grandes volúmenes de información diariamente, detectando inconsistencias bajo plazos exigentes.
 - Coordiné equipos de trabajo multidisciplinarios, fortaleciendo comunicación, organización y trabajo en equipo.
 
