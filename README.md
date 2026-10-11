@@ -1,7 +1,6 @@
 <div align="center">
-  <!-- Banner opcional - podés crear uno similar en Canva o dejar este espacio -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Isaac%20Jes%C3%BAs%20Acevedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollador%20Web%20Junior%20%7C%20Full-Stack%20en%20formaci%C3%B3n&descAlignY=55&descSize=18" />
-  <h3>👨‍💻 Desarrollador Web Junior</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Isaac%20Jes%C3%BAs%20Acevedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollador%20Web%20%7C%20JavaScript%20%C2%B7%20Node.js%20%C2%B7%20Vue.js%20%C2%B7%20SQL%20Server&descAlignY=55&descSize=18" />
+  <h3>👨‍💻 Desarrollador Web</h3>
   <p><strong>JavaScript · Node.js · React · Vue.js · SQL Server · Git · APIs REST</strong></p>
   <a href="mailto:isaac.acevedor1610@gmail.com">
     <img src="https://img.shields.io/badge/Email-isaac.acevedor1610@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -16,11 +15,11 @@
 
 ## 🚀 Sobre mí
 
-Soy Desarrollador Web Junior con experiencia práctica en desarrollo full-stack, construyendo aplicaciones web modernas con JavaScript, Node.js, React y Vue.js. Manejo bases de datos relacionales (SQL Server), diseño y consumo de APIs REST, y control de versiones con Git.
+Soy Desarrollador Web con experiencia práctica en desarrollo full-stack, construyendo aplicaciones web modernas con JavaScript, Node.js, React y Vue.js. Trabajo con bases de datos relacionales (SQL Server), diseño y consumo APIs REST, y uso Git para el control de versiones.
 
-Actualmente soy estudiante avanzado de Analista en Sistemas (3er año) en el ISFD y T N°114 — Instituto Tupac Amaru. Entre febrero 2023 y noviembre 2024 me desempeñé además como Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web.
+Estudio Analista en Sistemas (3er año) en el ISFD y T N°114 — Instituto Tupac Amaru. Entre febrero 2023 y noviembre 2024 me desempeñé además como Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web.
 
-Complemento mi perfil técnico con 5 años de experiencia en control de operaciones y gestión de datos, lo que me permite aportar capacidad analítica, organización, proactividad y orientación a resultados a cualquier equipo de desarrollo.
+Complemento mi perfil técnico con 5 años de experiencia en control de operaciones y gestión de datos, lo que me aporta capacidad analítica, organización, proactividad y orientación a resultados en cualquier equipo de desarrollo.
 
 💡 *"Construyo código limpio, bien documentado y orientado a la calidad, aplicando metodologías ágiles (Scrum/Kanban) en cada proyecto."*
 
@@ -103,10 +102,9 @@ Complemento mi perfil técnico con 5 años de experiencia en control de operacio
       </p>
     </td>
   </tr>
-  <!-- Agregá más proyectos acá cuando los tengas -->
 </table>
 
-🚧 **En progreso:** API REST con Node.js + Express + SQL Server, frontend en React.
+🚧 **En desarrollo:** API REST con Node.js + Express + SQL Server, frontend en React.
 
 ## 💼 Experiencia
 
@@ -115,12 +113,12 @@ Instituto Tupac Amaru | Febrero 2023 – Noviembre 2024
 
 - Dicté clases prácticas de desarrollo web (HTML, CSS, JavaScript, Vue.js), guiando a estudiantes en la construcción de proyectos reales.
 - Revisé y corregí código de estudiantes, reforzando buenas prácticas de programación, debugging e interpretación de consignas técnicas.
-- Desarrollé fuerte capacidad de comunicación técnica, paciencia y habilidad para explicar conceptos complejos de forma clara.
+- Desarrollé una fuerte capacidad de comunicación técnica y de explicación de conceptos complejos de forma clara.
 
 ### 📋 Operario
 Toxic Shine | Junio 2021 – Actualidad
 
-- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel que reemplazó procesos manuales, hoy en uso activo.
+- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel que reemplazó procesos manuales y hoy está en uso activo.
 - Analicé y validé grandes volúmenes de información diariamente, detectando inconsistencias bajo plazos exigentes.
 - Coordiné equipos de trabajo multidisciplinarios, fortaleciendo comunicación, organización y trabajo en equipo.
 
@@ -135,12 +133,12 @@ Toxic Shine | Junio 2021 – Actualidad
 
 - Analista en Sistemas — ISFD y T N°114, Instituto Tupac Amaru (3er año en curso)
 - Curso de Creación de Páginas Web — Municipalidad de General San Martín, 6 meses (2023)
-- Bachiller — Escuela Secundaria N°9 María G. de Galvagno (Completado)
+- Bachiller — Escuela Secundaria N°9 María G. de Galvagno
 
 ## 🌐 Idiomas
 
 - Español: Nativo
-- Inglés: Intermedio-alto (B2) — Comunicación escrita y verbal, lectura de documentación técnica
+- Inglés: Intermedio-alto (B2) — comunicación escrita y verbal, lectura de documentación técnica
 
 ## 📫 Contacto
 
@@ -150,7 +148,7 @@ Toxic Shine | Junio 2021 – Actualidad
   </a>
   <br><br>
   <a href="https://isaacjesusacevedo.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-isaacjesusacevedo.github.io/portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-isaacjesusacevedo.github.io/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <br><br>
   <a href="https://www.linkedin.com/in/isaac-acevedo-9a41a4282/">
