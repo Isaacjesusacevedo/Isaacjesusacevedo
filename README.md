@@ -17,6 +17,8 @@
 
 Soy Desarrollador Web y construyo aplicaciones full-stack con **Vue 3 + TypeScript** en el frontend y **ASP.NET Core + SQL Server / PostgreSQL** en el backend: APIs REST con autenticación JWT, arquitectura en capas, tests automatizados y despliegue en la nube.
 
+Actualmente mantengo **Sistema Industrial**, un sistema en producción desde 2023 que reemplazó planillas Excel en una fábrica de productos de limpieza, mejorando la productividad un **+40%** y reduciendo errores técnicos un **−60%**.
+
 Estudio Analista en Sistemas (3er año) en el ISFD y T N°114 — Instituto Tupac Amaru. Entre febrero 2023 y noviembre 2024 fui además Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web. Sigo ampliando mi stack con Node.js y React.
 
 Sumo 5 años de experiencia en control de operaciones y gestión de datos, lo que me aporta capacidad analítica, organización y orientación a resultados en cualquier equipo de desarrollo.
@@ -24,6 +26,50 @@ Sumo 5 años de experiencia en control de operaciones y gestión de datos, lo qu
 💡 *"Construyo código limpio, bien documentado y orientado a la calidad, aplicando metodologías ágiles (Scrum/Kanban) en cada proyecto."*
 
 ## 📂 Proyectos Destacados
+
+### 🏭 Sistema Industrial — [Live Demo](https://sistema-industrial-teal.vercel.app/semanas)
+
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <p><strong>Sistema web de gestión de producción industrial</strong> que reemplazó 5 años de planillas Excel manuales en una fábrica de productos de limpieza. <strong>En producción desde 2023</strong> con uso diario.</p>
+      <p>Centraliza el control semanal de producción: gestión de semanas laborales, tirado por turno, stock, insumos y cálculo automático de tachos con dashboard en tiempo real.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/Pinia-FFD859?logo=pinia&logoColor=black&style=flat-square" />
+        <img src="https://img.shields.io/badge/Element%20Plus-409EFF?logo=element&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/ASP.NET%20Core%209-512BD4?logo=dotnet&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/EF%20Core-512BD4?logo=dotnet&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white&style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" />
+      </p>
+      <p>
+        <a href="https://sistema-industrial-teal.vercel.app/semanas">
+          <img src="https://img.shields.io/badge/🔗%20Ver%20Demo-4285F4?style=for-the-badge" />
+        </a>
+        <a href="https://github.com/Isaacjesusacevedo/SistemaIndustrial">
+          <img src="https://img.shields.io/badge/📁%20Repositorio-181717?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <p><strong>📈 Impacto en producción</strong></p>
+      <ul>
+        <li>⚡ <strong>+40%</strong> productividad en sectores afectados</li>
+        <li>🐛 <strong>−60%</strong> errores técnicos</li>
+        <li>🤖 <strong>80%</strong> automatización del control</li>
+        <li>⏱️ Control de stock: <strong>3h → 1h</strong></li>
+        <li>💯 <strong>0</strong> errores de cálculo (antes: frecuentes)</li>
+      </ul>
+      <p><strong>Arquitectura</strong>: N-Tier (AD → BR → API), JWT, Stored Procedures, dashboard con KPIs en tiempo real.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Otros proyectos
 
 <table>
   <tr>
@@ -136,19 +182,20 @@ Sumo 5 años de experiencia en control de operaciones y gestión de datos, lo qu
 
 ## 💼 Experiencia
 
+### 📋 Operario + Desarrollador de Sistemas Internos
+Toxic Shine | Junio 2021 – Actualidad
+
+- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel (macros y fórmulas avanzadas) que reemplazó procesos manuales en 2020.
+- En 2023 desarrollé **Sistema Industrial**, una aplicación web full-stack que reemplazó el Excel, logrando **+40% de productividad**, **−60% de errores técnicos** y automatización del **80%** del control de stock (tarea que pasó de 3 horas a 1 hora semanal).
+- Analicé y validé grandes volúmenes de información diariamente, detectando inconsistencias bajo plazos exigentes.
+- Coordiné equipos de trabajo multidisciplinarios, fortaleciendo comunicación, organización y trabajo en equipo.
+
 ### 👨‍🏫 Tutor de Programación y Herramientas Digitales
 Instituto Tupac Amaru | Febrero 2023 – Noviembre 2024
 
 - Dicté clases prácticas de desarrollo web (HTML, CSS, JavaScript, Vue.js), guiando a estudiantes en la construcción de proyectos reales.
 - Revisé y corregí código de estudiantes, reforzando buenas prácticas de programación, debugging e interpretación de consignas técnicas.
 - Desarrollé una fuerte capacidad de comunicación técnica y de explicación de conceptos complejos de forma clara.
-
-### 📋 Operario
-Toxic Shine | Junio 2021 – Actualidad
-
-- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel (macros y fórmulas avanzadas) que reemplazó procesos manuales y hoy está en uso activo.
-- Analicé y validé grandes volúmenes de información diariamente, detectando inconsistencias bajo plazos exigentes.
-- Coordiné equipos de trabajo multidisciplinarios, fortaleciendo comunicación, organización y trabajo en equipo.
 
 ## 📊 GitHub Stats
 
