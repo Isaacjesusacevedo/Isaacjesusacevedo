@@ -11,6 +11,8 @@
   <a href="https://www.linkedin.com/in/isaac-acevedo-9a41a4282/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <br><br>
+  <img src="https://img.shields.io/badge/💼%20Abierto%20a%20nuevas%20oportunidades-Buenos%20Aires%20%C2%B7%20Presencial%20%7C%20H%C3%ADbrido%20%7C%20Remoto-22C55E?style=for-the-badge" />
 </div>
 
 ## 🚀 Sobre mí
@@ -19,7 +21,7 @@ Soy Desarrollador Web y construyo aplicaciones full-stack con **Vue 3 + TypeScri
 
 Actualmente mantengo **Sistema Industrial**, un sistema en producción desde 2023 que reemplazó planillas Excel en una fábrica de productos de limpieza, mejorando la productividad un **+40%** y reduciendo errores técnicos un **−60%**.
 
-Estudio Analista en Sistemas (3er año) en el ISFD y T N°114 — Instituto Tupac Amaru. Entre febrero 2023 y noviembre 2024 fui además Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web. Sigo ampliando mi stack con Node.js y React.
+Estoy terminando la carrera de Analista en Sistemas en el ISFD y T N°114 — Instituto Tupac Amaru (me queda una sola materia). Entre febrero 2023 y noviembre 2024 fui además Tutor de Programación, guiando a estudiantes en proyectos reales de desarrollo web. Sigo ampliando mi stack con Node.js y React.
 
 Sumo 5 años de experiencia en control de operaciones y gestión de datos, lo que me aporta capacidad analítica, organización y orientación a resultados en cualquier equipo de desarrollo.
 
@@ -185,7 +187,7 @@ Sumo 5 años de experiencia en control de operaciones y gestión de datos, lo qu
 ### 📋 Operario + Desarrollador de Sistemas Internos
 Toxic Shine | Junio 2021 – Actualidad
 
-- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel (macros y fórmulas avanzadas) que reemplazó procesos manuales en 2020.
+- Diseñé e implementé, por iniciativa propia, un sistema de control de gestión en Excel (macros y fórmulas avanzadas) que reemplazó procesos manuales.
 - En 2023 desarrollé **Sistema Industrial**, una aplicación web full-stack que reemplazó el Excel, logrando **+40% de productividad**, **−60% de errores técnicos** y automatización del **80%** del control de stock (tarea que pasó de 3 horas a 1 hora semanal).
 - Analicé y validé grandes volúmenes de información diariamente, detectando inconsistencias bajo plazos exigentes.
 - Coordiné equipos de trabajo multidisciplinarios, fortaleciendo comunicación, organización y trabajo en equipo.
@@ -197,16 +199,15 @@ Instituto Tupac Amaru | Febrero 2023 – Noviembre 2024
 - Revisé y corregí código de estudiantes, reforzando buenas prácticas de programación, debugging e interpretación de consignas técnicas.
 - Desarrollé una fuerte capacidad de comunicación técnica y de explicación de conceptos complejos de forma clara.
 
-## 📊 GitHub Stats
+## 📊 Actividad en GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Isaacjesusacevedo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isaacjesusacevedo&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=Isaacjesusacevedo&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones de Isaac Acevedo" />
 </div>
 
 ## 🎓 Formación
 
-- Analista en Sistemas — ISFD y T N°114, Instituto Tupac Amaru (3er año en curso)
+- Analista en Sistemas — ISFD y T N°114, Instituto Tupac Amaru (última materia en curso)
 - Curso de Creación de Páginas Web — Municipalidad de General San Martín, 6 meses (2023)
 - Bachiller — Escuela Secundaria N°9 María G. de Galvagno
 
