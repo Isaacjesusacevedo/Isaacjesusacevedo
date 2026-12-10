@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Isaac%20Jes%C3%BAs%20Acevedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollador%20Web%20%7C%20Vue.js%20%C2%B7%20TypeScript%20%C2%B7%20ASP.NET%20Core%20%C2%B7%20SQL%20Server&descAlignY=55&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Isaac%20Jes%C3%BAs%20Acevedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollador%20Web%20Full-Stack%20%C2%B7%20T%C3%A9cnico%20Superior%20en%20An%C3%A1lisis%20de%20Sistemas&descAlignY=55&descSize=18" />
 
   <a href="mailto:isaac.acevedor1610@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://isaacjesusacevedo.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
@@ -13,7 +13,7 @@
 Desarrollador Web full-stack: **Vue 3 + TypeScript** en el frontend y **ASP.NET Core + SQL Server / PostgreSQL** en el backend. Construyo APIs REST con JWT, arquitectura en capas y tests automatizados.
 
 - 🏭 Mantengo **Sistema Industrial**, en producción desde 2023 en una fábrica: **+40 %** de productividad y **−60 %** de errores.
-- 🎓 Estoy terminando la carrera de **Analista en Sistemas** (ISFD y T N°114 — Instituto Tupac Amaru).
+- 🎓 Soy **Técnico Superior en Análisis de Sistemas**: me recibí en diciembre de 2026 en el ISFD y T N°114 — Instituto Tupac Amaru.
 - 👨‍🏫 Fui tutor de programación (2023–2024) y sumo 5 años en control de operaciones y gestión de datos.
 - 🌱 Ahora estoy aprendiendo **Node.js + Express** y **React**.
 
@@ -60,7 +60,7 @@ Desarrollador Web full-stack: **Vue 3 + TypeScript** en el frontend y **ASP.NET 
   <tr>
     <td width="50%" valign="top">
       <h3>🏛️ Sistema de Gestión Institucional</h3>
-      <p>Gestión académica del Instituto Tupac Amaru: carreras, alumnos, profesores e inscripciones. <strong>ASP.NET Core 9</strong> N-Tier con JWT, BCrypt y 44 tests (MSTest + Moq); frontend en <strong>Vue 3 + TypeScript</strong>. <em>Proyecto en equipo.</em></p>
+      <p>Gestión académica del Instituto Tupac Amaru: carreras, alumnos, profesores e inscripciones. <strong>ASP.NET Core 9</strong> N-Tier con JWT, BCrypt y 44 tests (MSTest + Moq); frontend en <strong>HTML, CSS y JavaScript</strong>. <em>Proyecto final de la carrera, en equipo.</em></p>
       <a href="https://github.com/Isaacjesusacevedo/PaginaWebTupacAmaru"><img src="https://img.shields.io/badge/📁%20Repositorio-181717?style=for-the-badge&logo=github" /></a>
     </td>
     <td width="50%" valign="top">
@@ -107,7 +107,7 @@ Desarrollador Web full-stack: **Vue 3 + TypeScript** en el frontend y **ASP.NET 
 
 ## 🎓 Formación e idiomas
 
-- **Analista en Sistemas** — ISFD y T N°114, Instituto Tupac Amaru (última materia en curso)
+- **Técnico Superior en Análisis de Sistemas** — ISFD y T N°114, Instituto Tupac Amaru (egresado en diciembre de 2026)
 - **Creación de Páginas Web** — Municipalidad de General San Martín (2023)
 - **Idiomas:** español nativo · inglés intermedio-alto (B2)
 
